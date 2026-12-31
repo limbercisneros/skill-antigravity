@@ -1,7 +1,5 @@
 # antigravity-ui-design-system
 
-> **Estado:** Pre-alpha (`v0.1.0-pre-alpha`)
-
 Skill de sistema de diseño UX/UI unificado de alto contraste (Strong) inspirado en Google Antigravity Desktop, con modo oscuro (`[data-theme="dark"]`) y modo claro (`[data-theme="light"]`), acento único Azul y colores semánticos dedicados para cada estado.
 
 ## Contenido
@@ -33,10 +31,6 @@ En Windows (PowerShell):
 ```powershell
 git clone https://github.com/limbercisneros/skill-antigravity.git "$env:USERPROFILE\.gemini\config\skills\antigravity-ui-design-system"
 ```
-
-## Notas de pre-alpha
-
-Esta es la primera publicación en estado **pre-alpha**. La estructura, los tokens y las guías pueden cambiar antes de una versión estable.
 
 ## Licencia
 
