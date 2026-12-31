@@ -31,7 +31,3 @@ En Windows (PowerShell):
 ```powershell
 git clone https://github.com/limbercisneros/skill-antigravity.git "$env:USERPROFILE\.gemini\config\skills\antigravity-ui-design-system"
 ```
-
-## Licencia
-
-[MIT](./LICENSE) — Copyright (c) 2026 LimberCisneros.
