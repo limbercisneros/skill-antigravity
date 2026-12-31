@@ -1,0 +1,67 @@
+# Categoría: Business (181 íconos)
+
+[← Volver al catálogo](./README.md) · [Guía de uso](../../../references/01-fundamentos/material-symbols-outlined.md)
+
+| Ícono | Ícono | Ícono |
+| :--- | :--- | :--- |
+| [`account_balance`](../material-symbols-outlined/account_balance.svg) `e84f` | [`account_balance_wallet`](../material-symbols-outlined/account_balance_wallet.svg) `e850` | [`account_tree`](../material-symbols-outlined/account_tree.svg) `e97a` |
+| [`add_business`](../material-symbols-outlined/add_business.svg) `e729` | [`add_card`](../material-symbols-outlined/add_card.svg) `eb86` | [`add_chart`](../material-symbols-outlined/add_chart.svg) `e97b` |
+| [`add_shopping_cart`](../material-symbols-outlined/add_shopping_cart.svg) `e854` | [`analytics`](../material-symbols-outlined/analytics.svg) `ef3e` | [`area_chart`](../material-symbols-outlined/area_chart.svg) `e770` |
+| [`atm`](../material-symbols-outlined/atm.svg) `e573` | [`atr`](../material-symbols-outlined/atr.svg) `ebc7` | [`attach_money`](../material-symbols-outlined/attach_money.svg) `e227` |
+| [`bar_chart`](../material-symbols-outlined/bar_chart.svg) `e26b` | [`bar_chart_4_bars`](../material-symbols-outlined/bar_chart_4_bars.svg) `f681` | [`bar_chart_off`](../material-symbols-outlined/bar_chart_off.svg) `f411` |
+| [`barcode`](../material-symbols-outlined/barcode.svg) `e70b` | [`barcode_reader`](../material-symbols-outlined/barcode_reader.svg) `f85c` | [`barcode_scanner`](../material-symbols-outlined/barcode_scanner.svg) `e70c` |
+| [`bid_landscape`](../material-symbols-outlined/bid_landscape.svg) `e667` | [`bid_landscape_disabled`](../material-symbols-outlined/bid_landscape_disabled.svg) `ef81` | [`box`](../material-symbols-outlined/box.svg) `f5a4` |
+| [`box_add`](../material-symbols-outlined/box_add.svg) `f5a5` | [`box_edit`](../material-symbols-outlined/box_edit.svg) `f5a6` | [`briefcase_meal`](../material-symbols-outlined/briefcase_meal.svg) `f246` |
+| [`bubble_chart`](../material-symbols-outlined/bubble_chart.svg) `e6dd` | [`bullet_chart`](../material-symbols-outlined/bullet_chart.svg) `ffec7` | [`calculate`](../material-symbols-outlined/calculate.svg) `ea5f` |
+| [`candlestick_chart`](../material-symbols-outlined/candlestick_chart.svg) `ead4` | [`card_membership`](../material-symbols-outlined/card_membership.svg) `e8f7` | [`card_travel`](../material-symbols-outlined/card_travel.svg) `e8f8` |
+| [`cards_star`](../material-symbols-outlined/cards_star.svg) `f375` | [`cases`](../material-symbols-outlined/cases.svg) `e992` | [`chart_data`](../material-symbols-outlined/chart_data.svg) `e473` |
+| [`checkbook`](../material-symbols-outlined/checkbook.svg) `e70d` | [`contactless`](../material-symbols-outlined/contactless.svg) `ea71` | [`contactless_off`](../material-symbols-outlined/contactless_off.svg) `f858` |
+| [`conversion_path`](../material-symbols-outlined/conversion_path.svg) `f0c1` | [`conversion_path_off`](../material-symbols-outlined/conversion_path_off.svg) `f7b4` | [`conveyor_belt`](../material-symbols-outlined/conveyor_belt.svg) `f867` |
+| [`copyright`](../material-symbols-outlined/copyright.svg) `e90c` | [`corporate_fare`](../material-symbols-outlined/corporate_fare.svg) `f1d0` | [`credit_card`](../material-symbols-outlined/credit_card.svg) `e870` |
+| [`credit_card_clock`](../material-symbols-outlined/credit_card_clock.svg) `f438` | [`credit_card_gear`](../material-symbols-outlined/credit_card_gear.svg) `f52d` | [`credit_card_heart`](../material-symbols-outlined/credit_card_heart.svg) `f52c` |
+| [`credit_card_off`](../material-symbols-outlined/credit_card_off.svg) `e4f4` | [`credit_score`](../material-symbols-outlined/credit_score.svg) `eff1` | [`currency_bitcoin`](../material-symbols-outlined/currency_bitcoin.svg) `ebc5` |
+| [`currency_exchange`](../material-symbols-outlined/currency_exchange.svg) `eb70` | [`currency_franc`](../material-symbols-outlined/currency_franc.svg) `eafa` | [`currency_lira`](../material-symbols-outlined/currency_lira.svg) `eaef` |
+| [`currency_pound`](../material-symbols-outlined/currency_pound.svg) `eaf1` | [`currency_ruble`](../material-symbols-outlined/currency_ruble.svg) `eaec` | [`currency_rupee`](../material-symbols-outlined/currency_rupee.svg) `eaf7` |
+| [`currency_rupee_circle`](../material-symbols-outlined/currency_rupee_circle.svg) `f460` | [`currency_yen`](../material-symbols-outlined/currency_yen.svg) `eafb` | [`currency_yuan`](../material-symbols-outlined/currency_yuan.svg) `eaf9` |
+| [`data_exploration`](../material-symbols-outlined/data_exploration.svg) `e76f` | [`data_table`](../material-symbols-outlined/data_table.svg) `e99c` | [`database`](../material-symbols-outlined/database.svg) `f20e` |
+| [`database_off`](../material-symbols-outlined/database_off.svg) `f414` | [`database_search`](../material-symbols-outlined/database_search.svg) `f38e` | [`database_upload`](../material-symbols-outlined/database_upload.svg) `f3dc` |
+| [`delivery_truck_bolt`](../material-symbols-outlined/delivery_truck_bolt.svg) `f3a2` | [`delivery_truck_speed`](../material-symbols-outlined/delivery_truck_speed.svg) `f3a1` | [`domain`](../material-symbols-outlined/domain.svg) `e7ee` |
+| [`domain_add`](../material-symbols-outlined/domain_add.svg) `eb62` | [`domain_disabled`](../material-symbols-outlined/domain_disabled.svg) `e0ef` | [`domain_disabled_check`](../material-symbols-outlined/domain_disabled_check.svg) `ffec6` |
+| [`donut_large`](../material-symbols-outlined/donut_large.svg) `e917` | [`donut_small`](../material-symbols-outlined/donut_small.svg) `e918` | [`energy`](../material-symbols-outlined/energy.svg) `e9a6` |
+| [`enterprise`](../material-symbols-outlined/enterprise.svg) `e70e` | [`enterprise_off`](../material-symbols-outlined/enterprise_off.svg) `eb4d` | [`euro`](../material-symbols-outlined/euro.svg) `ea15` |
+| [`euro_symbol`](../material-symbols-outlined/euro_symbol.svg) `e926` | [`family_history`](../material-symbols-outlined/family_history.svg) `e0ad` | [`finance`](../material-symbols-outlined/finance.svg) `e6bf` |
+| [`finance_mode`](../material-symbols-outlined/finance_mode.svg) `ef92` | [`flowchart`](../material-symbols-outlined/flowchart.svg) `f38d` | [`flowsheet`](../material-symbols-outlined/flowsheet.svg) `e0ae` |
+| [`forklift`](../material-symbols-outlined/forklift.svg) `f868` | [`front_loader`](../material-symbols-outlined/front_loader.svg) `f869` | [`full_stacked_bar_chart`](../material-symbols-outlined/full_stacked_bar_chart.svg) `f212` |
+| [`graph_1`](../material-symbols-outlined/graph_1.svg) `f3a0` | [`graph_2`](../material-symbols-outlined/graph_2.svg) `f39f` | [`graph_3`](../material-symbols-outlined/graph_3.svg) `f39e` |
+| [`graph_4`](../material-symbols-outlined/graph_4.svg) `f39d` | [`graph_5`](../material-symbols-outlined/graph_5.svg) `f39c` | [`graph_6`](../material-symbols-outlined/graph_6.svg) `f39b` |
+| [`graph_7`](../material-symbols-outlined/graph_7.svg) `f346` | [`graph_8`](../material-symbols-outlined/graph_8.svg) `fffec` | [`grouped_bar_chart`](../material-symbols-outlined/grouped_bar_chart.svg) `f211` |
+| [`inactive_order`](../material-symbols-outlined/inactive_order.svg) `e0fc` | [`insert_chart`](../material-symbols-outlined/insert_chart.svg) `e24b` | [`leaderboard`](../material-symbols-outlined/leaderboard.svg) `f20c` |
+| [`legend_toggle`](../material-symbols-outlined/legend_toggle.svg) `f11b` | [`loyalty`](../material-symbols-outlined/loyalty.svg) `e89a` | [`mediation`](../material-symbols-outlined/mediation.svg) `efa7` |
+| [`meeting_room`](../material-symbols-outlined/meeting_room.svg) `eb4f` | [`mintmark`](../material-symbols-outlined/mintmark.svg) `efa9` | [`mitre`](../material-symbols-outlined/mitre.svg) `f547` |
+| [`mobile_tap`](../material-symbols-outlined/mobile_tap.svg) `ffeb2` | [`money`](../material-symbols-outlined/money.svg) `e57d` | [`money_bag`](../material-symbols-outlined/money_bag.svg) `f3ee` |
+| [`money_off`](../material-symbols-outlined/money_off.svg) `e25c` | [`money_range`](../material-symbols-outlined/money_range.svg) `f245` | [`monitoring`](../material-symbols-outlined/monitoring.svg) `f190` |
+| [`multiline_chart`](../material-symbols-outlined/multiline_chart.svg) `e6df` | [`network_node`](../material-symbols-outlined/network_node.svg) `f56e` | [`next_week`](../material-symbols-outlined/next_week.svg) `e16a` |
+| [`no_meeting_room`](../material-symbols-outlined/no_meeting_room.svg) `eb4e` | [`order_approve`](../material-symbols-outlined/order_approve.svg) `f812` | [`order_play`](../material-symbols-outlined/order_play.svg) `f811` |
+| [`orders`](../material-symbols-outlined/orders.svg) `eb14` | [`paid`](../material-symbols-outlined/paid.svg) `f041` | [`pallet`](../material-symbols-outlined/pallet.svg) `f86a` |
+| [`payment_arrow_down`](../material-symbols-outlined/payment_arrow_down.svg) `f2c0` | [`payment_card`](../material-symbols-outlined/payment_card.svg) `f2a1` | [`payments`](../material-symbols-outlined/payments.svg) `ef63` |
+| [`percent_discount`](../material-symbols-outlined/percent_discount.svg) `f244` | [`pie_chart`](../material-symbols-outlined/pie_chart.svg) `e6c4` | [`planner_review`](../material-symbols-outlined/planner_review.svg) `e694` |
+| [`podium`](../material-symbols-outlined/podium.svg) `f7fb` | [`precision_manufacturing`](../material-symbols-outlined/precision_manufacturing.svg) `f049` | [`price_change`](../material-symbols-outlined/price_change.svg) `f04a` |
+| [`price_check`](../material-symbols-outlined/price_check.svg) `f04b` | [`production_quantity_limits`](../material-symbols-outlined/production_quantity_limits.svg) `e1d1` | [`qr_code`](../material-symbols-outlined/qr_code.svg) `ef6b` |
+| [`qr_code_2`](../material-symbols-outlined/qr_code_2.svg) `e00a` | [`qr_code_2_add`](../material-symbols-outlined/qr_code_2_add.svg) `f658` | [`qr_code_scanner`](../material-symbols-outlined/qr_code_scanner.svg) `f206` |
+| [`query_stats`](../material-symbols-outlined/query_stats.svg) `e4fc` | [`quick_reorder`](../material-symbols-outlined/quick_reorder.svg) `eb15` | [`receipt`](../material-symbols-outlined/receipt.svg) `e8b0` |
+| [`receipt_long`](../material-symbols-outlined/receipt_long.svg) `ef6e` | [`receipt_long_off`](../material-symbols-outlined/receipt_long_off.svg) `f40a` | [`redeem`](../material-symbols-outlined/redeem.svg) `e8b1` |
+| [`remove_shopping_cart`](../material-symbols-outlined/remove_shopping_cart.svg) `e928` | [`room_preferences`](../material-symbols-outlined/room_preferences.svg) `f1b8` | [`savings`](../material-symbols-outlined/savings.svg) `e2eb` |
+| [`scatter_plot`](../material-symbols-outlined/scatter_plot.svg) `e268` | [`schema`](../material-symbols-outlined/schema.svg) `e4fd` | [`search_insights`](../material-symbols-outlined/search_insights.svg) `f4bc` |
+| [`sell`](../material-symbols-outlined/sell.svg) `f05b` | [`sell_cloud`](../material-symbols-outlined/sell_cloud.svg) `fff7b` | [`send_money`](../material-symbols-outlined/send_money.svg) `e8b7` |
+| [`shop`](../material-symbols-outlined/shop.svg) `e8c9` | [`shop_two`](../material-symbols-outlined/shop_two.svg) `e8ca` | [`shopping_bag`](../material-symbols-outlined/shopping_bag.svg) `f1cc` |
+| [`shopping_bag_speed`](../material-symbols-outlined/shopping_bag_speed.svg) `f39a` | [`shopping_basket`](../material-symbols-outlined/shopping_basket.svg) `e8cb` | [`shopping_cart`](../material-symbols-outlined/shopping_cart.svg) `e8cc` |
+| [`shopping_cart_off`](../material-symbols-outlined/shopping_cart_off.svg) `f4f7` | [`shoppingmode`](../material-symbols-outlined/shoppingmode.svg) `efb7` | [`show_chart`](../material-symbols-outlined/show_chart.svg) `e6e1` |
+| [`source_environment`](../material-symbols-outlined/source_environment.svg) `e527` | [`ssid_chart`](../material-symbols-outlined/ssid_chart.svg) `eb66` | [`stacked_bar_chart`](../material-symbols-outlined/stacked_bar_chart.svg) `e9e6` |
+| [`stacked_line_chart`](../material-symbols-outlined/stacked_line_chart.svg) `f22b` | [`store`](../material-symbols-outlined/store.svg) `e8d1` | [`storefront`](../material-symbols-outlined/storefront.svg) `ea12` |
+| [`strikethrough_s`](../material-symbols-outlined/strikethrough_s.svg) `e257` | [`tenancy`](../material-symbols-outlined/tenancy.svg) `f0e3` | [`timeline`](../material-symbols-outlined/timeline.svg) `e922` |
+| [`toll`](../material-symbols-outlined/toll.svg) `e8e0` | [`track_changes`](../material-symbols-outlined/track_changes.svg) `e8e1` | [`trending_down`](../material-symbols-outlined/trending_down.svg) `e8e3` |
+| [`trending_flat`](../material-symbols-outlined/trending_flat.svg) `e8e4` | [`trending_up`](../material-symbols-outlined/trending_up.svg) `e8e5` | [`trolley`](../material-symbols-outlined/trolley.svg) `f86b` |
+| [`troubleshoot`](../material-symbols-outlined/troubleshoot.svg) `e1d2` | [`universal_currency`](../material-symbols-outlined/universal_currency.svg) `e9fa` | [`universal_currency_alt`](../material-symbols-outlined/universal_currency_alt.svg) `e734` |
+| [`upi_pay`](../material-symbols-outlined/upi_pay.svg) `f3cf` | [`wallet`](../material-symbols-outlined/wallet.svg) `f8ff` | [`waterfall_chart`](../material-symbols-outlined/waterfall_chart.svg) `ea00` |
+| [`work`](../material-symbols-outlined/work.svg) `e8f9` | [`work_alert`](../material-symbols-outlined/work_alert.svg) `f5f7` | [`work_history`](../material-symbols-outlined/work_history.svg) `ec09` |
+| [`work_update`](../material-symbols-outlined/work_update.svg) `f5f8` |  |  |

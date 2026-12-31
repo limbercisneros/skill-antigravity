@@ -1,0 +1,18 @@
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+*.lnk
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Editors / temp
+*.tmp
+*.log
+*.swp
+.vscode/
+.idea/

@@ -1,0 +1,49 @@
+# Categoría: Transit (127 íconos)
+
+[← Volver al catálogo](./README.md) · [Guía de uso](../../../references/01-fundamentos/material-symbols-outlined.md)
+
+| Ícono | Ícono | Ícono |
+| :--- | :--- | :--- |
+| [`agriculture`](../material-symbols-outlined/agriculture.svg) `ea79` | [`airlines`](../material-symbols-outlined/airlines.svg) `e7ca` | [`airport_shuttle`](../material-symbols-outlined/airport_shuttle.svg) `eb3c` |
+| [`ambulance`](../material-symbols-outlined/ambulance.svg) `f803` | [`auto_towing`](../material-symbols-outlined/auto_towing.svg) `e71e` | [`auto_transmission`](../material-symbols-outlined/auto_transmission.svg) `f53f` |
+| [`bike_dock`](../material-symbols-outlined/bike_dock.svg) `f47b` | [`bike_lane`](../material-symbols-outlined/bike_lane.svg) `f47a` | [`bike_scooter`](../material-symbols-outlined/bike_scooter.svg) `ef45` |
+| [`boat_bus`](../material-symbols-outlined/boat_bus.svg) `f36d` | [`boat_railway`](../material-symbols-outlined/boat_railway.svg) `f36c` | [`bus_alert`](../material-symbols-outlined/bus_alert.svg) `e98f` |
+| [`bus_map_pin`](../material-symbols-outlined/bus_map_pin.svg) `fffa2` | [`bus_railway`](../material-symbols-outlined/bus_railway.svg) `f36b` | [`cable_car`](../material-symbols-outlined/cable_car.svg) `f479` |
+| [`car_crash`](../material-symbols-outlined/car_crash.svg) `ebf2` | [`car_defrost_left`](../material-symbols-outlined/car_defrost_left.svg) `f344` | [`car_defrost_low_left`](../material-symbols-outlined/car_defrost_low_left.svg) `f343` |
+| [`car_defrost_low_right`](../material-symbols-outlined/car_defrost_low_right.svg) `f342` | [`car_defrost_mid_left`](../material-symbols-outlined/car_defrost_mid_left.svg) `f278` | [`car_defrost_mid_low_left`](../material-symbols-outlined/car_defrost_mid_low_left.svg) `f341` |
+| [`car_defrost_mid_low_right`](../material-symbols-outlined/car_defrost_mid_low_right.svg) `f277` | [`car_defrost_mid_right`](../material-symbols-outlined/car_defrost_mid_right.svg) `f340` | [`car_defrost_right`](../material-symbols-outlined/car_defrost_right.svg) `f33f` |
+| [`car_fan_low_left`](../material-symbols-outlined/car_fan_low_left.svg) `f33e` | [`car_fan_low_mid_left`](../material-symbols-outlined/car_fan_low_mid_left.svg) `f33d` | [`car_fan_low_right`](../material-symbols-outlined/car_fan_low_right.svg) `f33c` |
+| [`car_fan_mid_left`](../material-symbols-outlined/car_fan_mid_left.svg) `f33b` | [`car_fan_mid_low_right`](../material-symbols-outlined/car_fan_mid_low_right.svg) `f33a` | [`car_fan_mid_right`](../material-symbols-outlined/car_fan_mid_right.svg) `f339` |
+| [`car_fan_recirculate`](../material-symbols-outlined/car_fan_recirculate.svg) `f338` | [`car_fan_recirculate_2`](../material-symbols-outlined/car_fan_recirculate_2.svg) `fff40` | [`car_gear`](../material-symbols-outlined/car_gear.svg) `f337` |
+| [`car_lock`](../material-symbols-outlined/car_lock.svg) `f336` | [`car_mirror_heat`](../material-symbols-outlined/car_mirror_heat.svg) `f335` | [`car_seat_off`](../material-symbols-outlined/car_seat_off.svg) `ffebe` |
+| [`car_tag`](../material-symbols-outlined/car_tag.svg) `f4e3` | [`commute`](../material-symbols-outlined/commute.svg) `e940` | [`departure_board`](../material-symbols-outlined/departure_board.svg) `e576` |
+| [`directions_bike`](../material-symbols-outlined/directions_bike.svg) `e52f` | [`directions_boat`](../material-symbols-outlined/directions_boat.svg) `e532` | [`directions_bus`](../material-symbols-outlined/directions_bus.svg) `e530` |
+| [`directions_car`](../material-symbols-outlined/directions_car.svg) `e531` | [`directions_railway`](../material-symbols-outlined/directions_railway.svg) `e534` | [`directions_railway_2`](../material-symbols-outlined/directions_railway_2.svg) `f462` |
+| [`directions_run`](../material-symbols-outlined/directions_run.svg) `e566` | [`directions_subway`](../material-symbols-outlined/directions_subway.svg) `e533` | [`directions_walk`](../material-symbols-outlined/directions_walk.svg) `e536` |
+| [`electric_bike`](../material-symbols-outlined/electric_bike.svg) `eb1b` | [`electric_car`](../material-symbols-outlined/electric_car.svg) `eb1c` | [`electric_moped`](../material-symbols-outlined/electric_moped.svg) `eb1d` |
+| [`electric_rickshaw`](../material-symbols-outlined/electric_rickshaw.svg) `eb1e` | [`electric_scooter`](../material-symbols-outlined/electric_scooter.svg) `eb1f` | [`fan_focus`](../material-symbols-outlined/fan_focus.svg) `f334` |
+| [`fan_indirect`](../material-symbols-outlined/fan_indirect.svg) `f333` | [`flight`](../material-symbols-outlined/flight.svg) `e539` | [`flight_land`](../material-symbols-outlined/flight_land.svg) `e904` |
+| [`flight_takeoff`](../material-symbols-outlined/flight_takeoff.svg) `e905` | [`flyover`](../material-symbols-outlined/flyover.svg) `f478` | [`fork_left`](../material-symbols-outlined/fork_left.svg) `eba0` |
+| [`fork_right`](../material-symbols-outlined/fork_right.svg) `ebac` | [`funicular`](../material-symbols-outlined/funicular.svg) `f477` | [`garage_check`](../material-symbols-outlined/garage_check.svg) `f28d` |
+| [`garage_money`](../material-symbols-outlined/garage_money.svg) `f28c` | [`gondola_lift`](../material-symbols-outlined/gondola_lift.svg) `f476` | [`hail`](../material-symbols-outlined/hail.svg) `e9b1` |
+| [`hov`](../material-symbols-outlined/hov.svg) `f475` | [`hvac_max_defrost`](../material-symbols-outlined/hvac_max_defrost.svg) `f332` | [`local_shipping`](../material-symbols-outlined/local_shipping.svg) `e558` |
+| [`local_taxi`](../material-symbols-outlined/local_taxi.svg) `e559` | [`metro`](../material-symbols-outlined/metro.svg) `f474` | [`monorail`](../material-symbols-outlined/monorail.svg) `f473` |
+| [`moped`](../material-symbols-outlined/moped.svg) `eb28` | [`moped_package`](../material-symbols-outlined/moped_package.svg) `f28b` | [`motorcycle`](../material-symbols-outlined/motorcycle.svg) `e91b` |
+| [`no_crash`](../material-symbols-outlined/no_crash.svg) `ebf0` | [`no_transfer`](../material-symbols-outlined/no_transfer.svg) `f1d5` | [`parking_meter`](../material-symbols-outlined/parking_meter.svg) `f28a` |
+| [`parking_sign`](../material-symbols-outlined/parking_sign.svg) `f289` | [`parking_valet`](../material-symbols-outlined/parking_valet.svg) `f288` | [`pedal_bike`](../material-symbols-outlined/pedal_bike.svg) `eb29` |
+| [`plane_contrails`](../material-symbols-outlined/plane_contrails.svg) `f2ac` | [`railway_alert`](../material-symbols-outlined/railway_alert.svg) `e9d1` | [`railway_alert_2`](../material-symbols-outlined/railway_alert_2.svg) `f461` |
+| [`road`](../material-symbols-outlined/road.svg) `f472` | [`rv_hookup`](../material-symbols-outlined/rv_hookup.svg) `e642` | [`sailing`](../material-symbols-outlined/sailing.svg) `e502` |
+| [`scooter`](../material-symbols-outlined/scooter.svg) `f471` | [`seat_cool_left`](../material-symbols-outlined/seat_cool_left.svg) `f331` | [`seat_cool_right`](../material-symbols-outlined/seat_cool_right.svg) `f330` |
+| [`seat_heat_left`](../material-symbols-outlined/seat_heat_left.svg) `f32f` | [`seat_heat_right`](../material-symbols-outlined/seat_heat_right.svg) `f32e` | [`seat_read`](../material-symbols-outlined/seat_read.svg) `ffeda` |
+| [`seat_vent_left`](../material-symbols-outlined/seat_vent_left.svg) `f32d` | [`seat_vent_right`](../material-symbols-outlined/seat_vent_right.svg) `f32c` | [`seat_window`](../material-symbols-outlined/seat_window.svg) `ffee1` |
+| [`snowmobile`](../material-symbols-outlined/snowmobile.svg) `e503` | [`speed_camera`](../material-symbols-outlined/speed_camera.svg) `f470` | [`steering_wheel_cool`](../material-symbols-outlined/steering_wheel_cool.svg) `ffebd` |
+| [`steering_wheel_heat`](../material-symbols-outlined/steering_wheel_heat.svg) `f32b` | [`subway`](../material-symbols-outlined/subway.svg) `e56f` | [`subway_walk`](../material-symbols-outlined/subway_walk.svg) `f287` |
+| [`swap_driving_apps`](../material-symbols-outlined/swap_driving_apps.svg) `e69e` | [`swap_driving_apps_wheel`](../material-symbols-outlined/swap_driving_apps_wheel.svg) `e69f` | [`taxi_alert`](../material-symbols-outlined/taxi_alert.svg) `ef74` |
+| [`tire_repair`](../material-symbols-outlined/tire_repair.svg) `ebc8` | [`traffic_jam`](../material-symbols-outlined/traffic_jam.svg) `f46f` | [`train`](../material-symbols-outlined/train.svg) `e570` |
+| [`tram`](../material-symbols-outlined/tram.svg) `e571` | [`transit_ticket`](../material-symbols-outlined/transit_ticket.svg) `f3f1` | [`transportation`](../material-symbols-outlined/transportation.svg) `e21d` |
+| [`trolley_cable_car`](../material-symbols-outlined/trolley_cable_car.svg) `f46e` | [`turn_left`](../material-symbols-outlined/turn_left.svg) `eba6` | [`turn_right`](../material-symbols-outlined/turn_right.svg) `ebab` |
+| [`turn_sharp_left`](../material-symbols-outlined/turn_sharp_left.svg) `eba7` | [`turn_sharp_right`](../material-symbols-outlined/turn_sharp_right.svg) `ebaa` | [`turn_slight_left`](../material-symbols-outlined/turn_slight_left.svg) `eba4` |
+| [`turn_slight_right`](../material-symbols-outlined/turn_slight_right.svg) `eb9a` | [`two_wheeler`](../material-symbols-outlined/two_wheeler.svg) `e9f9` | [`u_turn_left`](../material-symbols-outlined/u_turn_left.svg) `eba1` |
+| [`u_turn_right`](../material-symbols-outlined/u_turn_right.svg) `eba2` | [`unpaved_road`](../material-symbols-outlined/unpaved_road.svg) `f46d` | [`walk_bike`](../material-symbols-outlined/walk_bike.svg) `fff01` |
+| [`windshield_defrost_auto`](../material-symbols-outlined/windshield_defrost_auto.svg) `f248` | [`windshield_defrost_front`](../material-symbols-outlined/windshield_defrost_front.svg) `f32a` | [`windshield_defrost_rear`](../material-symbols-outlined/windshield_defrost_rear.svg) `f329` |
+| [`windshield_heat_front`](../material-symbols-outlined/windshield_heat_front.svg) `f328` |  |  |

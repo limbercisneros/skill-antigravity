@@ -1,0 +1,69 @@
+# Categoría: Household (189 íconos)
+
+[← Volver al catálogo](./README.md) · [Guía de uso](../../../references/01-fundamentos/material-symbols-outlined.md)
+
+| Ícono | Ícono | Ícono |
+| :--- | :--- | :--- |
+| [`ac_unit`](../material-symbols-outlined/ac_unit.svg) `eb3b` | [`air_freshener`](../material-symbols-outlined/air_freshener.svg) `e2ca` | [`air_purifier`](../material-symbols-outlined/air_purifier.svg) `e97e` |
+| [`air_purifier_gen`](../material-symbols-outlined/air_purifier_gen.svg) `e829` | [`apparel`](../material-symbols-outlined/apparel.svg) `ef7b` | [`back_hand`](../material-symbols-outlined/back_hand.svg) `e764` |
+| [`balcony`](../material-symbols-outlined/balcony.svg) `e58f` | [`bath_soak`](../material-symbols-outlined/bath_soak.svg) `f2a0` | [`bathroom`](../material-symbols-outlined/bathroom.svg) `efdd` |
+| [`bathtub`](../material-symbols-outlined/bathtub.svg) `ea41` | [`bed`](../material-symbols-outlined/bed.svg) `efdf` | [`bedroom_baby`](../material-symbols-outlined/bedroom_baby.svg) `efe0` |
+| [`bedroom_child`](../material-symbols-outlined/bedroom_child.svg) `efe1` | [`bedroom_parent`](../material-symbols-outlined/bedroom_parent.svg) `efe2` | [`blanket`](../material-symbols-outlined/blanket.svg) `e828` |
+| [`blender`](../material-symbols-outlined/blender.svg) `efe3` | [`blinds`](../material-symbols-outlined/blinds.svg) `e286` | [`blinds_2`](../material-symbols-outlined/blinds_2.svg) `fff78` |
+| [`blinds_2_closed`](../material-symbols-outlined/blinds_2_closed.svg) `fff79` | [`blinds_closed`](../material-symbols-outlined/blinds_closed.svg) `ec1f` | [`camera_indoor`](../material-symbols-outlined/camera_indoor.svg) `efe9` |
+| [`camera_outdoor`](../material-symbols-outlined/camera_outdoor.svg) `efea` | [`chair`](../material-symbols-outlined/chair.svg) `efed` | [`chair_alt`](../material-symbols-outlined/chair_alt.svg) `efee` |
+| [`chair_counter`](../material-symbols-outlined/chair_counter.svg) `f29f` | [`chair_fireplace`](../material-symbols-outlined/chair_fireplace.svg) `f29e` | [`chair_umbrella`](../material-symbols-outlined/chair_umbrella.svg) `f29d` |
+| [`checkroom`](../material-symbols-outlined/checkroom.svg) `f19e` | [`child_care`](../material-symbols-outlined/child_care.svg) `eb41` | [`coffee`](../material-symbols-outlined/coffee.svg) `efef` |
+| [`coffee_maker`](../material-symbols-outlined/coffee_maker.svg) `eff0` | [`controller_gen`](../material-symbols-outlined/controller_gen.svg) `e83d` | [`cooking`](../material-symbols-outlined/cooking.svg) `e2b6` |
+| [`countertops`](../material-symbols-outlined/countertops.svg) `f1f7` | [`crib`](../material-symbols-outlined/crib.svg) `e588` | [`curtains`](../material-symbols-outlined/curtains.svg) `ec1e` |
+| [`curtains_closed`](../material-symbols-outlined/curtains_closed.svg) `ec1d` | [`deck`](../material-symbols-outlined/deck.svg) `ea42` | [`desk`](../material-symbols-outlined/desk.svg) `f8f4` |
+| [`detector_smoke`](../material-symbols-outlined/detector_smoke.svg) `e285` | [`dine_heart`](../material-symbols-outlined/dine_heart.svg) `f29c` | [`dine_lamp`](../material-symbols-outlined/dine_lamp.svg) `f29b` |
+| [`dining`](../material-symbols-outlined/dining.svg) `eff4` | [`dishwasher`](../material-symbols-outlined/dishwasher.svg) `e9a0` | [`dishwasher_gen`](../material-symbols-outlined/dishwasher_gen.svg) `e832` |
+| [`door_back`](../material-symbols-outlined/door_back.svg) `effc` | [`door_front`](../material-symbols-outlined/door_front.svg) `effd` | [`door_sliding`](../material-symbols-outlined/door_sliding.svg) `effe` |
+| [`doorbell`](../material-symbols-outlined/doorbell.svg) `efff` | [`doorbell_3p`](../material-symbols-outlined/doorbell_3p.svg) `e1e7` | [`dresser`](../material-symbols-outlined/dresser.svg) `e210` |
+| [`dry`](../material-symbols-outlined/dry.svg) `f1b3` | [`electric_bolt`](../material-symbols-outlined/electric_bolt.svg) `ec1c` | [`electric_meter`](../material-symbols-outlined/electric_meter.svg) `ec1b` |
+| [`emergency_heat`](../material-symbols-outlined/emergency_heat.svg) `f15d` | [`emergency_heat_2`](../material-symbols-outlined/emergency_heat_2.svg) `f4e5` | [`emergency_home`](../material-symbols-outlined/emergency_home.svg) `e82a` |
+| [`emergency_recording`](../material-symbols-outlined/emergency_recording.svg) `ebf4` | [`emergency_share`](../material-symbols-outlined/emergency_share.svg) `ebf6` | [`emergency_share_off`](../material-symbols-outlined/emergency_share_off.svg) `f59e` |
+| [`energy_program_saving`](../material-symbols-outlined/energy_program_saving.svg) `f15f` | [`energy_program_time_used`](../material-symbols-outlined/energy_program_time_used.svg) `f161` | [`energy_savings_leaf`](../material-symbols-outlined/energy_savings_leaf.svg) `ec1a` |
+| [`event_seat`](../material-symbols-outlined/event_seat.svg) `e903` | [`family_home`](../material-symbols-outlined/family_home.svg) `eb26` | [`faucet`](../material-symbols-outlined/faucet.svg) `e278` |
+| [`fence`](../material-symbols-outlined/fence.svg) `f1f6` | [`fire_check`](../material-symbols-outlined/fire_check.svg) `fffa8` | [`fire_extinguisher`](../material-symbols-outlined/fire_extinguisher.svg) `f1d8` |
+| [`fireplace`](../material-symbols-outlined/fireplace.svg) `ea43` | [`flatware`](../material-symbols-outlined/flatware.svg) `f00c` | [`fork_spoon`](../material-symbols-outlined/fork_spoon.svg) `f3e4` |
+| [`foundation`](../material-symbols-outlined/foundation.svg) `f200` | [`fragrance`](../material-symbols-outlined/fragrance.svg) `f345` | [`garage`](../material-symbols-outlined/garage.svg) `f011` |
+| [`garage_door`](../material-symbols-outlined/garage_door.svg) `e714` | [`garage_door_open`](../material-symbols-outlined/garage_door_open.svg) `fff77` | [`garage_home`](../material-symbols-outlined/garage_home.svg) `e82d` |
+| [`gas_meter`](../material-symbols-outlined/gas_meter.svg) `ec19` | [`gate`](../material-symbols-outlined/gate.svg) `e277` | [`grass`](../material-symbols-outlined/grass.svg) `f205` |
+| [`grocery`](../material-symbols-outlined/grocery.svg) `ef97` | [`hallway`](../material-symbols-outlined/hallway.svg) `e6f8` | [`hardware`](../material-symbols-outlined/hardware.svg) `ea59` |
+| [`health_and_beauty`](../material-symbols-outlined/health_and_beauty.svg) `ef9d` | [`heat_pump`](../material-symbols-outlined/heat_pump.svg) `ec18` | [`high_chair`](../material-symbols-outlined/high_chair.svg) `f29a` |
+| [`highlight`](../material-symbols-outlined/highlight.svg) `e25f` | [`home_and_garden`](../material-symbols-outlined/home_and_garden.svg) `ef9f` | [`home_improvement_and_tools`](../material-symbols-outlined/home_improvement_and_tools.svg) `efa0` |
+| [`home_iot_device`](../material-symbols-outlined/home_iot_device.svg) `e283` | [`hot_tub`](../material-symbols-outlined/hot_tub.svg) `eb46` | [`house`](../material-symbols-outlined/house.svg) `ea44` |
+| [`house_siding`](../material-symbols-outlined/house_siding.svg) `f202` | [`household_supplies`](../material-symbols-outlined/household_supplies.svg) `efa1` | [`humidity_high`](../material-symbols-outlined/humidity_high.svg) `f163` |
+| [`humidity_low`](../material-symbols-outlined/humidity_low.svg) `f164` | [`humidity_mid`](../material-symbols-outlined/humidity_mid.svg) `f165` | [`hvac`](../material-symbols-outlined/hvac.svg) `f10e` |
+| [`in_home_mode`](../material-symbols-outlined/in_home_mode.svg) `e833` | [`iron`](../material-symbols-outlined/iron.svg) `e583` | [`kettle`](../material-symbols-outlined/kettle.svg) `e2b9` |
+| [`king_bed`](../material-symbols-outlined/king_bed.svg) `ea45` | [`kitchen`](../material-symbols-outlined/kitchen.svg) `eb47` | [`light`](../material-symbols-outlined/light.svg) `f02a` |
+| [`light_group_2`](../material-symbols-outlined/light_group_2.svg) `fff76` | [`light_off`](../material-symbols-outlined/light_off.svg) `e9b8` | [`lightbulb_2`](../material-symbols-outlined/lightbulb_2.svg) `f3e3` |
+| [`lightstrip`](../material-symbols-outlined/lightstrip.svg) `fff75` | [`living`](../material-symbols-outlined/living.svg) `f02b` | [`matter`](../material-symbols-outlined/matter.svg) `e907` |
+| [`microwave`](../material-symbols-outlined/microwave.svg) `f204` | [`microwave_gen`](../material-symbols-outlined/microwave_gen.svg) `e847` | [`mode_cool`](../material-symbols-outlined/mode_cool.svg) `f166` |
+| [`mode_cool_off`](../material-symbols-outlined/mode_cool_off.svg) `f167` | [`mode_fan`](../material-symbols-outlined/mode_fan.svg) `f168` | [`mode_fan_2`](../material-symbols-outlined/mode_fan_2.svg) `fffd0` |
+| [`mode_fan_off`](../material-symbols-outlined/mode_fan_off.svg) `ec17` | [`mode_heat`](../material-symbols-outlined/mode_heat.svg) `f16a` | [`mode_heat_cool`](../material-symbols-outlined/mode_heat_cool.svg) `f16b` |
+| [`mode_heat_off`](../material-symbols-outlined/mode_heat_off.svg) `f16d` | [`mode_night`](../material-symbols-outlined/mode_night.svg) `f036` | [`mode_off_on`](../material-symbols-outlined/mode_off_on.svg) `f16f` |
+| [`mop`](../material-symbols-outlined/mop.svg) `e28d` | [`multicooker`](../material-symbols-outlined/multicooker.svg) `e293` | [`outdoor_grill`](../material-symbols-outlined/outdoor_grill.svg) `ea47` |
+| [`outlet`](../material-symbols-outlined/outlet.svg) `f1d4` | [`oven`](../material-symbols-outlined/oven.svg) `e9c7` | [`oven_gen`](../material-symbols-outlined/oven_gen.svg) `e843` |
+| [`propane`](../material-symbols-outlined/propane.svg) `ec14` | [`propane_tank`](../material-symbols-outlined/propane_tank.svg) `ec13` | [`range_hood`](../material-symbols-outlined/range_hood.svg) `e1ea` |
+| [`remote_gen`](../material-symbols-outlined/remote_gen.svg) `e83e` | [`roller_shades`](../material-symbols-outlined/roller_shades.svg) `ec12` | [`roller_shades_closed`](../material-symbols-outlined/roller_shades_closed.svg) `ec11` |
+| [`roofing`](../material-symbols-outlined/roofing.svg) `f201` | [`scene`](../material-symbols-outlined/scene.svg) `e2a7` | [`sensor_door`](../material-symbols-outlined/sensor_door.svg) `f1b5` |
+| [`sensor_occupied`](../material-symbols-outlined/sensor_occupied.svg) `ec10` | [`sensor_window`](../material-symbols-outlined/sensor_window.svg) `f1b4` | [`sensors`](../material-symbols-outlined/sensors.svg) `e51e` |
+| [`sensors_off`](../material-symbols-outlined/sensors_off.svg) `e51f` | [`shades`](../material-symbols-outlined/shades.svg) `fff73` | [`shades_closed`](../material-symbols-outlined/shades_closed.svg) `fff74` |
+| [`shelves`](../material-symbols-outlined/shelves.svg) `f86e` | [`shield_moon`](../material-symbols-outlined/shield_moon.svg) `eaa9` | [`shower`](../material-symbols-outlined/shower.svg) `f061` |
+| [`single_bed`](../material-symbols-outlined/single_bed.svg) `ea48` | [`skillet`](../material-symbols-outlined/skillet.svg) `f543` | [`skillet_cooktop`](../material-symbols-outlined/skillet_cooktop.svg) `f544` |
+| [`smart_outlet`](../material-symbols-outlined/smart_outlet.svg) `e844` | [`soap`](../material-symbols-outlined/soap.svg) `f1b2` | [`soundbar`](../material-symbols-outlined/soundbar.svg) `fff72` |
+| [`speaker_2`](../material-symbols-outlined/speaker_2.svg) `fff71` | [`sprinkler`](../material-symbols-outlined/sprinkler.svg) `e29a` | [`stockpot`](../material-symbols-outlined/stockpot.svg) `f545` |
+| [`stroller`](../material-symbols-outlined/stroller.svg) `f1ae` | [`styler`](../material-symbols-outlined/styler.svg) `e273` | [`subwoofer`](../material-symbols-outlined/subwoofer.svg) `fff70` |
+| [`switch`](../material-symbols-outlined/switch.svg) `e1f4` | [`switch_off`](../material-symbols-outlined/switch_off.svg) `fff6f` | [`table_bar`](../material-symbols-outlined/table_bar.svg) `ead2` |
+| [`table_large`](../material-symbols-outlined/table_large.svg) `f299` | [`table_restaurant`](../material-symbols-outlined/table_restaurant.svg) `eac6` | [`tamper_detection_off`](../material-symbols-outlined/tamper_detection_off.svg) `e82e` |
+| [`thermometer`](../material-symbols-outlined/thermometer.svg) `e846` | [`thermometer_add`](../material-symbols-outlined/thermometer_add.svg) `f582` | [`thermometer_alert`](../material-symbols-outlined/thermometer_alert.svg) `ffffb` |
+| [`thermometer_gain`](../material-symbols-outlined/thermometer_gain.svg) `f6d8` | [`thermometer_loss`](../material-symbols-outlined/thermometer_loss.svg) `f6d7` | [`thermometer_minus`](../material-symbols-outlined/thermometer_minus.svg) `f581` |
+| [`thermostat_auto`](../material-symbols-outlined/thermostat_auto.svg) `f077` | [`thermostat_carbon`](../material-symbols-outlined/thermostat_carbon.svg) `f178` | [`tv_gen`](../material-symbols-outlined/tv_gen.svg) `e830` |
+| [`tv_with_assistant`](../material-symbols-outlined/tv_with_assistant.svg) `e785` | [`umbrella`](../material-symbols-outlined/umbrella.svg) `f1ad` | [`vacuum`](../material-symbols-outlined/vacuum.svg) `efc5` |
+| [`vacuum_2`](../material-symbols-outlined/vacuum_2.svg) `fff6d` | [`vacuum_2_on`](../material-symbols-outlined/vacuum_2_on.svg) `fff6e` | [`valve`](../material-symbols-outlined/valve.svg) `e224` |
+| [`vertical_shades`](../material-symbols-outlined/vertical_shades.svg) `ec0e` | [`vertical_shades_closed`](../material-symbols-outlined/vertical_shades_closed.svg) `ec0d` | [`wall_art`](../material-symbols-outlined/wall_art.svg) `efcb` |
+| [`wash`](../material-symbols-outlined/wash.svg) `f1b1` | [`water_damage`](../material-symbols-outlined/water_damage.svg) `f203` | [`water_heater`](../material-symbols-outlined/water_heater.svg) `e284` |
+| [`weekend`](../material-symbols-outlined/weekend.svg) `e16b` | [`window`](../material-symbols-outlined/window.svg) `f088` | [`yard`](../material-symbols-outlined/yard.svg) `f089` |
