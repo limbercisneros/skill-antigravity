@@ -1,0 +1,28 @@
+name: Mejora de documentación
+description: Sugiere aclaraciones, ejemplos o ajustes de redacción en guías existentes.
+title: "docs: "
+labels: ["documentation"]
+body:
+  - type: input
+    id: file_path
+    attributes:
+      label: Documento afectado
+      placeholder: "Ej.: references/02-acciones-entradas/botones.md"
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: Qué necesita mejorar
+      description: Describe la sección ambigua, desactualizada o incompleta.
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Cambio sugerido
+      description: Incluye una propuesta breve de texto o estructura.
+    validations:
+      required: false
