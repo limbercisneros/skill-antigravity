@@ -1,0 +1,29 @@
+name: Propuesta de mejora
+description: Propone un nuevo patrón, componente, regla o capacidad para la skill o sus scripts.
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Necesidad o problema
+      description: Describe qué vacío cubre esta propuesta.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Propuesta
+      description: Detalla qué debería agregarse o cambiarse y dónde encaja dentro de la estructura actual.
+    validations:
+      required: true
+
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Criterios de aceptación
+      description: Indica cómo verificar que la mejora está completa y respeta el sistema de diseño.
+      placeholder: "- Mantiene acento único Azul\n- Contempla modo dark y light\n- Pasa scripts/validar-skill.py"
+    validations:
+      required: false
